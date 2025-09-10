@@ -1,2 +1,20 @@
 # CodeAlpha-Internship_phyton-programming
-import os,shutil def move_images(src,dest):     os.makedirs(dest,exist_ok=True)     [shutil.move(f"{src}/{f}",dest) or print(f"Moved: {f}") for f in os.listdir(src) if f.endswith(".jpg")] move_images("C:/Users/Dinesh/Downloads","C:/Users/Dinesh/Pictures/JPG_Files")
+def chatbot():
+    print("🤖 Chatbot: Hi! Type 'bye' to exit.")
+
+    while True:
+        user_input = input("You: ").lower()
+
+        if user_input == "hello":
+            print("Chatbot: Hi there!")
+        elif user_input == "how are you":
+            print("Chatbot: I'm fine, thanks! How about you?")
+        elif user_input == "bye":
+            print("Chatbot: Goodbye! 👋")
+            break
+        else:
+            print("Chatbot: Sorry, I don't understand that.")
+
+
+if __name__ == "__main__":
+    chatbot()
